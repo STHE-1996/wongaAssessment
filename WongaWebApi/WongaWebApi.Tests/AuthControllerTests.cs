@@ -185,7 +185,8 @@ namespace WongaWebApi.WongaWebApi.Tests
             Assert.Null(ok.Value);
         }
 
-     
+      
+
         private static void SetAuthenticatedUser(ControllerBase controller, int userId)
         {
             var claims = new[]
